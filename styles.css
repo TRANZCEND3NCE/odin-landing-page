@@ -91,7 +91,6 @@ ul {
 .header .container {
   display: flex;
   align-items: center;
-  /* border: 1px solid */
 }
 
 .header .container img {
@@ -111,4 +110,79 @@ ul {
   border-radius: 10px;
   background-color: #3882f6;
   color: white;
+  font-weight: bold;
+}
+
+.boxes .container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.box img {
+  width: 300px;
+  height: 200px;
+}
+
+.box {
+  flex: 1;
+  background: #1f2937;
+  color: white;
+  border-radius: 10px;
+  margin: 20px 10px;
+  padding: 15px 20px;
+  width: 340px;
+}
+
+img {
+  max-width: 100%
+}
+
+
+
+.quote {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #e5e7eb;
+  height: 200px;
+}
+
+.wake-up {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 200px;
+}
+
+.wake-up p {
+  font-size: 15px;
+}
+
+.wake-up .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;;
+  background-color: #3882f6;
+  color: white;
+  border-radius: 5px;
+  width:  900px;
+  height: 100px;
+}
+
+.wake-up .container button {
+  width: 100px;
+  padding: 7px;
+  margin-top: 10px;
+  border-radius: 10px;
+  background-color: #3882f6;
+  color: white;
+  font-weight: bold;
+}
+
+
+.content-wrapper {
+  display: flex;
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 100px; 
 }
